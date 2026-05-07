@@ -1,0 +1,17 @@
+form {
+    display: flex;
+    flex-direction: column;
+
+    gap: 0.5rem;
+
+    padding: 1rem;
+}
+
+form input {
+    color: white;
+    background-color: rgb(40, 40, 40);
+}
+
+form button {
+    background-color: dodgerblue;
+}
